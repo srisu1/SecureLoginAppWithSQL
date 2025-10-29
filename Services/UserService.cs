@@ -7,10 +7,10 @@ namespace SecureLoginApp.Services {
   public class UserService {
 
     private List<User> users;
-    private StorageService storage;
+    private SqlStorageService storage;
 
     public UserService() {
-      storage = new StorageService();
+      storage = new SqlStorageService();
       users = storage.LoadUsers(); // Load users from file
     }
 
@@ -19,25 +19,35 @@ namespace SecureLoginApp.Services {
     }
 
     public void AddUser(User user) {
-      users.Add(user);
-      SaveUsers(); // Save immediately
+    users.Add(user);
+    storage.SaveUser(user); // save just the newly added user
     }
 
-    public void SaveUsers() {
-      storage.SaveUsers(users); // Save current list to JSON
-    }
 
-    public User? GetUserByUsername(string username) {
-      foreach (var user in users) {
-        if (user.username.Equals(username, StringComparison.OrdinalIgnoreCase)) {
+
+
+    public User? GetUserByUsername(string username)
+    {
+      foreach (var user in users)
+      {
+        if (user.username.Equals(username, StringComparison.OrdinalIgnoreCase))
+        {
           return user;
         }
       }
       return null;
     }
 
-    public void UpdateUsers() {
-      storage.SaveUsers(users); // Saves list from here to JSON
+    public void SaveUsers()
+    {
+      storage.SaveUsers(users); //save the entire list
     }
+    
+    public void UpdateUser(User user) {
+    storage.UpdateUser(user);
+}
+
+
+    
   }
 }

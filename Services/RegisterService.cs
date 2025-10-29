@@ -82,8 +82,12 @@ namespace SecureLoginApp.Services{
 
         RegularUser newUser= new RegularUser(username,password);
         userservice.GetAllUsers().Add(newUser);
+        userservice.AddUser(newUser); 
+
 
         Console.WriteLine($"User '{username}' registered successfully!");
+
+       
 
 
 

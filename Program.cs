@@ -25,8 +25,7 @@ namespace SecureLoginApp {
           case "1":
             // Register new user
             registerService.Register();
-            // Save after registration
-            userService.UpdateUsers();
+          
             break;
 
           case "2":
@@ -51,7 +50,7 @@ namespace SecureLoginApp {
             break;
         }
 
-        Console.WriteLine("\nPress Enter to continue...");
+        Console.WriteLine("Press Enter to continue...");
         Console.ReadLine();
         Console.Clear();
       }

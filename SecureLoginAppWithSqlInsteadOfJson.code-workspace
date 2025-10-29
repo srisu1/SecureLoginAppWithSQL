@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"name": "SecureLoginApp",
+			"path": "."
+		}
+	],
+	"settings": {
+		"dataworkspace.excludedProjects": [
+			"SecureLoginApp/SecureLoginApp.sqlproj"
+		]
+	}
+}

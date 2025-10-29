@@ -19,7 +19,8 @@ namespace SecureLoginApp.Services{
       string username = Console.ReadLine();
               
       Console.WriteLine("Enter password:");
-      string password = Console.ReadLine();
+        string password = Console.ReadLine();
+      
 
       //find user
       User user = null;
@@ -44,7 +45,7 @@ namespace SecureLoginApp.Services{
 
       //successful login
       user.failedattempts = 0;
-      userservice.SaveUsers();
+      userservice.UpdateUser(user); 
       Console.WriteLine($"Login successful! Welcome {user.username}");
       return user;
       }
@@ -55,13 +56,13 @@ namespace SecureLoginApp.Services{
       user.failedattempts++;
       if(user.failedattempts >= maxattempts){
         user.islocked = true;
-        userservice.SaveUsers();
+        userservice.UpdateUser(user); 
         throw new Exception($"Account LOCKED after {maxattempts} failed attempts!");
         }
       else{
 
           int remaining = maxattempts - user.failedattempts;
-          userservice.SaveUsers();
+          userservice.UpdateUser(user); 
           throw new Exception($"Wrong password! Attempts remaining: {remaining}");
           }
        }

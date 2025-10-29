@@ -1,0 +1,17 @@
+CREATE DATABASE SecureLoginApp;
+GO
+
+USE SecureLoginApp;
+GO
+
+CREATE TABLE Users(
+  Id INT IDENTITY(1,1) PRIMARY KEY,
+  Usename VARCHAR(200) NOT NULL UNIQUE,
+  Passwords VARCHAR(200) NOT NULL,
+  IsLocked BIT NOT NULL DEFAULT 0,
+  FailedAttempt INT NOT NULL DEFAULT 0,
+  UserType VARCHAR(15) NOT NULL,
+
+);
+GO
+

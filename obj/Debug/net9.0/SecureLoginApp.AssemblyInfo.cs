@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SecureLoginApp")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b70c6a3137b0a1ccb448ea37512e58a06175bb91")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+abb036b8757af6562f9ab0cf5adbda1a82c66304")]
 [assembly: System.Reflection.AssemblyProductAttribute("SecureLoginApp")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SecureLoginApp")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

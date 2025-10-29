@@ -1,7 +1,13 @@
 [
   {
-    "username": "SrisuK",
-    "password": " Test@12345",
+    "username": "Rikika",
+    "password": "Ritika@1234567",
+    "islocked": false,
+    "failedattempts": 0
+  },
+  {
+    "username": "Suyasa",
+    "password": "Suyasa@12325",
     "islocked": false,
     "failedattempts": 0
   }
